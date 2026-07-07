@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Class: Master Workflow Automation</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary: #0f172a;
+            --text: #334155;
+            --light-bg: #f8fafc;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: var(--text);
+            background-color: var(--light-bg);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--secondary);
+            color: var(--white);
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        .header-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--white);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #94a3b8;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 3rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        @media (max-width: 600px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .card {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h3 {
+            color: var(--secondary);
+            margin-bottom: 0.75rem;
+            font-size: 1.25rem;
+            border-bottom: 2px solid var(--light-bg);
+            padding-bottom: 0.5rem;
+        }
+
+        .card ul {
+            list-style-type: none;
+        }
+
+        .card li {
+            margin-bottom: 0.5rem;
+            position: relative;
+            padding-left: 1.25rem;
+        }
+
+        .card li::before {
+            content: "✓";
+            color: var(--primary);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .framework-section {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .framework-section h2 {
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+
+        .framework-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .step {
+            background: var(--light-bg);
+            padding: 1rem;
+            border-radius: 6px;
+            text-align: center;
+            border: 1px solid #e2e8f0;
+        }
+
+        .step-number {
+            display: inline-block;
+            background: var(--primary);
+            color: var(--white);
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            line-height: 28px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .step-name {
+            font-weight: 600;
+            color: var(--secondary);
+            display: block;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            color: #64748b;
+            font-size: 0.9rem;
+            margin-top: 4rem;
+            border-top: 1px solid #e2e8f0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1>AI Class Website</h1>
+            <p>Master AI prompt engineering to accelerate your daily workflows.</p>
+        </div>
+    </header>
+
+    <main>
+        <div class="grid">
+            <div class="card">
+                <h3>Best For:</h3>
+                <ul>
+                    <li>Everyday business tasks</li>
+                    <li>High-quality image generation</li>
+                    <li>Workflow automation</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Time Commitment</h3>
+                <p style="font-size: 1.5rem; font-weight: bold; color: var(--primary); margin-top: 0.5rem;">
+                    ~ 6 Hours
+                </p>
+                <p style="color: #64748b; font-size: 0.9rem; margin-top: 0.5rem;">Self-paced interactive learning.</p>
+            </div>
+        </div>
+
+        <section class="framework-section">
+            <h2>What You Learn</h2>
+            <p>Master the foundational <strong>5-step framework</strong> designed to streamline your professional writing, accurately analyze data, and build reusable prompt libraries.</p>
+            
+            <div class="framework-grid">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <span class="step-name">Task</span>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <span class="step-name">Context</span>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <span class="step-name">Persona</span>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <span class="step-name">Format</span>
+                </div>
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <span class="step-name">References</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AI Class Portal. Built to optimize productivity.</p>
+    </footer>
+
+</body>
+</html>
